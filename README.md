@@ -23,6 +23,9 @@ Final-year Computer Science undergraduate interested in Data Science — turning
 [![Python Course](https://img.shields.io/badge/Python_Course-SDST_2025-2563EB?style=flat)](certifications/Python-Course-SDST-2025.pdf)
 [![Ignite India](https://img.shields.io/badge/Ignite_India-Wadhwani_Foundation_2025-F26522?style=flat)](certifications/Wadhwani-Foundation-Ignite-India-2025.pdf)
 
+**🏆 Patent:**
+[![Patent Published - DocOnWire](https://img.shields.io/badge/Patent_Published-DocOnWire_2026-F59E0B?style=flat)](https://github.com/KURUBA-SANJAY2337/ai-face-recognition-door-locking-system/blob/main/docs/Patent-Application-202641013137-DocOnWire.jpg)
+
 - **Languages & Data:** Python, SQL
 - **Data Analysis & Visualisation:** Pandas, NumPy, Matplotlib
 - **Interests:** Data Analysis, Machine Learning, AI-powered systems, Embedded AI
