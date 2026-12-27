@@ -7,6 +7,8 @@ Final-year Computer Science undergraduate interested in Data Science — turning
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kuruba_Sanjay-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kuruba-sanjay-309180314)
 
+> 🏆 **Patent Published:** *DocOnWire: AI-Based Face Recognition Door Unlocking and Monitoring System* — Indian Patent Application No. **202641013137 A** (Published: 20 Feb 2026) · Co-inventor, QIS College of Engineering & Technology · [View patent publication](https://github.com/KURUBA-SANJAY2337/ai-face-recognition-door-locking-system/blob/main/docs/Patent-Application-202641013137-DocOnWire.jpg)
+
 ## 🛠️ Technical Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -28,6 +30,8 @@ Final-year Computer Science undergraduate interested in Data Science — turning
 ## 🚀 Featured Projects
 
 ### 1. [AI Face Recognition Door Unlocking & Monitoring System](https://github.com/KURUBA-SANJAY2337/ai-face-recognition-door-locking-system) 🏆 *Patent Published*
+
+**🏆 Patent Published:** *DocOnWire: AI-Based Face Recognition Door Unlocking and Monitoring System* — Indian Patent Application No. **202641013137 A**, published 20 Feb 2026 (co-inventor). [View patent publication](https://github.com/KURUBA-SANJAY2337/ai-face-recognition-door-locking-system/blob/main/docs/Patent-Application-202641013137-DocOnWire.jpg)
 
 A hands-free, AI-powered door access system that replaces vulnerable lock-and-key mechanisms.
 Real-time face recognition runs on the **Kendryte K210** edge-AI module for image capture and processing. On a successful match, an **Arduino-controlled solenoid lock** unlocks the door — preventing unauthorised access while removing the risk of lost keys.
