@@ -14,9 +14,14 @@ Final-year Computer Science undergraduate interested in Data Science — turning
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat&logo=plotly&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076CB?style=flat&logo=mathworks&logoColor=white)
 
-- **Languages & Data:** Python, SQL, MATLAB
+**Certifications:**
+[![NPTEL Data Analytics with Python](https://img.shields.io/badge/NPTEL-Data_Analytics_with_Python_2026-9E1B32?style=flat)](certifications/NPTEL-Data-Analytics-with-Python-2026.pdf)
+[![AI-ML Virtual Internship](https://img.shields.io/badge/AI_ML_Virtual_Internship-EduSkills_2026-0F766E?style=flat)](certifications/AI-ML-Virtual-Internship-EduSkills-2026.pdf)
+[![Python Course](https://img.shields.io/badge/Python_Course-SDST_2025-2563EB?style=flat)](certifications/Python-Course-SDST-2025.pdf)
+[![Ignite India](https://img.shields.io/badge/Ignite_India-Wadhwani_Foundation_2025-F26522?style=flat)](certifications/Wadhwani-Foundation-Ignite-India-2025.pdf)
+
+- **Languages & Data:** Python, SQL
 - **Data Analysis & Visualisation:** Pandas, NumPy, Matplotlib
 - **Interests:** Data Analysis, Machine Learning, AI-powered systems, Embedded AI
 
@@ -41,6 +46,7 @@ Features proximity-based matching using precise coordinate calculations, real-ti
 
 - **Data Analytics with Python** — NPTEL, IIT Roorkee (Jan-Apr 2026) · Consolidated score: 57% · 4 credits · Roll No: NPTEL26CS86S551600752 — [Certificate](certifications/NPTEL-Data-Analytics-with-Python-2026.pdf)
 - **AI-ML Virtual Internship** — EduSkills x AICTE, supported by Google for Developers (Apr-Jun 2026) · 8 weeks · Grade O (Outstanding) · Certificate ID: 4826964bd82175dfe7e8 — [Certificate](certifications/AI-ML-Virtual-Internship-EduSkills-2026.pdf)
+- **Ignite India** — Wadhwani Foundation (10 Sep 2025) · 42 hours of training · Entrepreneurial skills in ideation, business modeling, and financial planning — [Certificate](certifications/Wadhwani-Foundation-Ignite-India-2025.pdf)
 - **Python Course** — SDST (5 May - 20 June 2025) · Certificate ID: SDST-25-04745 — [Certificate](certifications/Python-Course-SDST-2025.pdf)
 
 ## 🎯 What I'm Looking For
