@@ -37,6 +37,12 @@ Security is enforced at exit: an **exit weight-verification module** compares th
 A web-based, on-demand platform connecting households with **verified electricians, plumbers, and home-repair professionals**.
 Features proximity-based matching using precise coordinate calculations, real-time notifications, in-app messaging, and a credentials-verification backend — bridging the trust and discovery gap for urban and semi-urban households.
 
+## 🏆 Certifications
+
+- **Data Analytics with Python** — NPTEL, IIT Roorkee (Jan-Apr 2026) · Consolidated score: 57% · 4 credits · Roll No: NPTEL26CS86S551600752 — [Certificate](certifications/NPTEL-Data-Analytics-with-Python-2026.pdf)
+- **AI-ML Virtual Internship** — EduSkills x AICTE, supported by Google for Developers (Apr-Jun 2026) · 8 weeks · Grade O (Outstanding) · Certificate ID: 4826964bd82175dfe7e8 — [Certificate](certifications/AI-ML-Virtual-Internship-EduSkills-2026.pdf)
+- **Python Course** — SDST (5 May - 20 June 2025) · Certificate ID: SDST-25-04745 — [Certificate](certifications/Python-Course-SDST-2025.pdf)
+
 ## 🎯 What I'm Looking For
 
 Data Science internships and entry-level opportunities where I can apply Python, SQL, and data-analysis skills to real-world problems.
