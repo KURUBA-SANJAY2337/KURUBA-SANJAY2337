@@ -5,7 +5,16 @@
 
 Final-year Computer Science undergraduate interested in Data Science — turning raw data into insights and intelligent systems. I enjoy building end-to-end projects from problem analysis and system design to implementation, and I hold a **published patent** for an AI-based face-recognition security system.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kuruba_Sanjay-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kuruba-sanjay-309180314)
+
 ## 🛠️ Technical Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat&logo=plotly&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076CB?style=flat&logo=mathworks&logoColor=white)
 
 - **Languages & Data:** Python, SQL, MATLAB
 - **Data Analysis & Visualisation:** Pandas, NumPy, Matplotlib
@@ -13,15 +22,18 @@ Final-year Computer Science undergraduate interested in Data Science — turning
 
 ## 🚀 Featured Projects
 
-### 1. AI Face Recognition Door Unlocking & Monitoring System 🏆 *Patent Published*
+### 1. [AI Face Recognition Door Unlocking & Monitoring System](https://github.com/KURUBA-SANJAY2337/ai-face-recognition-door-locking-system) 🏆 *Patent Published*
+
 A hands-free, AI-powered door access system that replaces vulnerable lock-and-key mechanisms.
 Real-time face recognition runs on the **Kendryte K210** edge-AI module for image capture and processing. On a successful match, an **Arduino-controlled solenoid lock** unlocks the door — preventing unauthorised access while removing the risk of lost keys.
 
-### 2. Smart Self-Checkout Billing System (Mobile Application)
+### 2. [Smart Self-Checkout Billing System (Mobile Application)](https://github.com/KURUBA-SANJAY2337/smart-self-checkout-billing-system)
+
 A mobile-based self-checkout platform that lets customers scan, bill, and pay independently — reducing queues, billing errors, and peak-hour congestion in supermarkets and malls.
 Security is enforced at exit: an **exit weight-verification module** compares the measured weight of items with the billed items, authorising checkout only when they match, preventing theft. Backed by a **cloud-based database**.
 
-### 3. Real-Time Local Service Finder
+### 3. [Real-Time Local Service Finder](https://github.com/KURUBA-SANJAY2337/real-time-local-service-finder)
+
 A web-based, on-demand platform connecting households with **verified electricians, plumbers, and home-repair professionals**.
 Features proximity-based matching using precise coordinate calculations, real-time notifications, in-app messaging, and a credentials-verification backend — bridging the trust and discovery gap for urban and semi-urban households.
 
